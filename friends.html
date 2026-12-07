@@ -1,0 +1,223 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Mona" />
+  <title>My Friends &amp; Gallery | MonaVerse</title>
+  <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    #friends .split-dark .split-inner {
+      margin-top: 0;
+      padding-top: 1.5rem;
+    }
+
+    .mv-friends-explanation {
+      margin-top: 1.35rem;
+      padding: 1rem 1.2rem;
+      border-radius: 14px;
+      background-color: rgba(255, 253, 249, 0.08);
+      border: 1px solid rgba(207, 169, 126, 0.35);
+      color: #f6eadc;
+      font-size: 0.94rem;
+      line-height: 1.65;
+    }
+
+    #gallery .mini-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.1rem;
+    }
+
+    #gallery .mini-post {
+      display: flex;
+      flex-direction: column;
+    }
+
+    #gallery .gallery-photo {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+    }
+
+    .mv-gallery-big-video-box {
+      margin-top: 1.4rem;
+      width: 100%;
+    }
+
+    .mv-gallery-big-video-player {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      min-height: 340px;
+      object-fit: cover;
+      background-color: #28150d;
+      border-radius: 12px;
+    }
+
+    @media (max-width: 960px) {
+      #gallery .mini-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .mv-gallery-big-video-player {
+        min-height: 240px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      #gallery .mini-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <div id="mv-notice-banner" class="notice-banner" role="status">
+    <span>Welcome to <strong>MonaVerse</strong> — Scroll up or down to experience smooth editorial motion.</span>
+    <button type="button" id="mv-close-notice" class="notice-close" aria-label="Close notification">
+      &times;
+    </button>
+  </div>
+
+  <header id="mv-header" class="site-header">
+    <div class="container header-flex">
+      <a href="index.html" class="monogram-badge" aria-label="MonaVerse Home">MV</a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="aboutme.html">About Me</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Experience &amp; Skills</a></li>
+          <li><a href="friends.html">My Friends</a></li>
+          <li><a href="friends.html#gallery">Photo Gallery</a></li>
+          <li><a href="hobbies.html">My Hobbies</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="education.html" class="btn-pill">My Resume</a>
+    </div>
+  </header>
+
+  <section id="friends" class="split-showcase reveal-on-scroll" data-motion="up">
+    <div class="split-dark">
+      <div class="split-inner">
+        <p class="section-tag section-tag-light">CIRCLE &amp; MEMORIES</p>
+        <h2><em>My Friends</em></h2>
+        <p class="friends-intro">
+          Surrounded by wonderful people who make every moment more meaningful, memorable and special.
+        </p>
+
+        <div class="friends-featured-box">
+          <img src="images/friends-main.jpg" alt="Mona and friends together" class="friends-main-photo" />
+          <p class="friends-caption">Campus memories &amp; study squad • UiTM</p>
+        </div>
+
+        <div class="friends-sub-grid">
+          <div class="friend-mini-card">
+            <img src="images/friend-1.jpg" alt="Mona and best friends 1" class="friend-sub-photo" />
+            <span>Study &amp; Coffee Buddies</span>
+          </div>
+          <div class="friend-mini-card">
+            <img src="images/friend-2.jpg" alt="Mona and best friends 2" class="friend-sub-photo" />
+            <span>Classmates &amp; Events</span>
+          </div>
+        </div>
+
+        <p class="mv-friends-explanation">
+         From high school memories to new friendship in university, each person has brought something special into my life__ These little moments remind me how beautiful it is to grow, learn and create memories together.
+        </p>
+      </div>
+    </div>
+
+    <div id="gallery" class="split-light">
+      <div class="split-inner">
+        <div class="section-heading-center">
+          <h3><em>Photo Gallery</em></h3>
+          <p class="mini-kicker">CURATED MOMENTS, SNAPSHOTS &amp; AESTHETICS</p>
+        </div>
+
+        <div class="mini-grid">
+          <article class="mini-post">
+            <div class="mini-post-head">
+              <span class="mini-dot"></span>
+              <span>monaverse.01</span>
+            </div>
+            <img src="images/gallery-1.jpg" alt="MonaVerse gallery photo 1" class="gallery-photo" />
+            <p class="mini-caption">&hearts; Memories with My Favourite People.</p>
+          </article>
+
+          <article class="mini-post">
+            <div class="mini-post-head">
+              <span class="mini-dot"></span>
+              <span>monaverse.02</span>
+            </div>
+            <img src="images/gallery-2.jpg" alt="MonaVerse gallery photo 2" class="gallery-photo" />
+            <p class="mini-caption">&hearts; A Throwback to Beautiful Days.</p>
+          </article>
+
+          <article class="mini-post">
+            <div class="mini-post-head">
+              <span class="mini-dot"></span>
+              <span>monaverse.03</span>
+            </div>
+            <img src="images/gallery-3.jpg" alt="MonaVerse gallery photo 3" class="gallery-photo" />
+            <p class="mini-caption">&hearts; Moments That Make Me Smile.</p>
+          </article>
+
+          <article class="mini-post">
+            <div class="mini-post-head">
+              <span class="mini-dot"></span>
+              <span>monaverse.04</span>
+            </div>
+            <img src="images/gallery-4.jpg" alt="MonaVerse gallery photo 4" class="gallery-photo" />
+            <p class="mini-caption">&hearts; Adventures Worth Remembering.</p>
+          </article>
+
+          <article class="mini-post">
+            <div class="mini-post-head">
+              <span class="mini-dot"></span>
+              <span>monaverse.05</span>
+            </div>
+            <img src="images/gallery-5.jpg" alt="MonaVerse gallery photo 5" class="gallery-photo" />
+            <p class="mini-caption">&hearts; Happiness in the Simplest Moments.</p>
+          </article>
+
+          <article class="mini-post">
+            <div class="mini-post-head">
+              <span class="mini-dot"></span>
+              <span>monaverse.06</span>
+            </div>
+            <img src="images/gallery-6.jpg" alt="MonaVerse gallery photo 6" class="gallery-photo" />
+            <p class="mini-caption">&hearts; Forever Grateful for These Memories.</p>
+          </article>
+        </div>
+
+        <article class="mini-post mv-gallery-big-video-box">
+          <div class="mini-post-head">
+            <span class="mini-dot"></span>
+            <span>monaverse.video</span>
+          </div>
+          <video class="mv-gallery-big-video-player" controls preload="metadata">
+            <source src="video/gallery-video.mp4" type="video/mp4" />
+           
+          </video>
+          <p class="mini-caption">&hearts; Every little moment tells a story, and this is a small part of mine.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 <strong>MonaVerse</strong>. All rights reserved.</p>
+      <p class="small-note">IMD318 Personal Resume Website • Classic Floral Editorial Theme</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

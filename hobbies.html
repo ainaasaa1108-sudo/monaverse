@@ -1,0 +1,219 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Mona" />
+  <title>My Hobbies | MonaVerse</title>
+  <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    .mv-hobby-custom-list {
+      list-style: none;
+      margin: 0.9rem 0 0 0;
+      padding: 0;
+      text-align: left;
+    }
+
+    .mv-hobby-custom-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.55rem;
+      margin-bottom: 0.45rem;
+      font-size: 0.9rem;
+      line-height: 1.55;
+      color: #4a2d1b;
+    }
+
+    .mv-hobby-custom-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .mv-shoe-icon {
+      flex: 0 0 18px;
+      width: 18px;
+      height: 18px;
+      margin-top: 0.18rem;
+      color: #111111;
+    }
+
+    .mv-flower-list {
+      padding-left: 0;
+    }
+
+    .mv-flower-list li {
+      position: relative;
+      display: block;
+      padding-left: 1.55rem;
+    }
+
+    .mv-flower-list li::before {
+      content: "\273F";
+      position: absolute;
+      left: 0;
+      top: 0.02rem;
+      font-size: 1.05rem;
+      line-height: 1.4;
+      color: #9e7152;
+    }
+
+    .mv-mp3-separate-box {
+      margin-top: 1.5rem;
+      margin-bottom: 1.25rem;
+      padding: 1.25rem 1.4rem;
+      border-radius: 14px;
+      background: #fffaf3;
+      border: 1px solid rgba(90, 55, 30, 0.18);
+      text-align: left;
+    }
+
+    .mv-mp3-track-title {
+      margin: 0.25rem 0 0.85rem 0;
+      font-size: 1.05rem;
+      color: #3b2212;
+    }
+
+    .mv-local-audio-player {
+      display: block;
+      width: 100%;
+    }
+  </style>
+</head>
+<body id="top">
+
+  <div id="mv-notice-banner" class="notice-banner" role="status">
+    <span>Welcome to <strong>MonaVerse</strong> — Scroll up or down to experience smooth editorial motion.</span>
+    <button type="button" id="mv-close-notice" class="notice-close" aria-label="Close notification">
+      &times;
+    </button>
+  </div>
+
+  <header id="mv-header" class="site-header">
+    <div class="container header-flex">
+      <a href="index.html" class="monogram-badge" aria-label="MonaVerse Home">MV</a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="aboutme.html">About Me</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Experience &amp; Skills</a></li>
+          <li><a href="friends.html">My Friends</a></li>
+          <li><a href="friends.html#gallery">Photo Gallery</a></li>
+          <li><a href="hobbies.html">My Hobbies</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="education.html" class="btn-pill">My Resume</a>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section id="hobbies" class="card-section editorial-card full-focus-section reveal-on-scroll" data-motion="up">
+      <div class="centered-section-header">
+        <p class="section-tag">LEISURE &amp; CREATIVE SPARKS</p>
+        <h2><em>My Hobbies</em></h2>
+        <div class="ornament-divider" aria-hidden="true"><span>&#10022;</span></div>
+      </div>
+
+      <div class="hobbies-two-grid">
+        <figure class="hobby-photo-card">
+          <img src="images/hobby-1.jpg" alt="Hobby photo 1" class="hobby-img" />
+          <figcaption>Hobby 01 • Exploring Places •</figcaption>
+          <ul class="mv-hobby-custom-list">
+            <li>
+              <svg class="mv-shoe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 15.5c0-1.6.9-2.8 2.4-3.3l2.4-.8c.8-.3 1.4-1 1.6-1.8l.4-1.6c.2-.7.8-1 1.4-.7l1.8.8c.5.2.9.7 1.1 1.2l.5 1.5c.3.8 1 1.4 1.8 1.6l3.4.9c1.4.4 2.2 1.5 2.2 2.9v1.6c0 .8-.6 1.5-1.5 1.5H3.5c-.8 0-1.5-.7-1.5-1.5v-1z" />
+                <path d="M2 15.5h20" />
+                <path d="M11.2 9.4l-1.5 1.6" />
+                <path d="M12.6 10.6l-1.6 1.7" />
+                <path d="M14 11.8l-1.5 1.5" />
+              </svg>
+              <span>Exploring beautiful waterfall and rivers.</span>
+            </li>
+            <li>
+              <svg class="mv-shoe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 15.5c0-1.6.9-2.8 2.4-3.3l2.4-.8c.8-.3 1.4-1 1.6-1.8l.4-1.6c.2-.7.8-1 1.4-.7l1.8.8c.5.2.9.7 1.1 1.2l.5 1.5c.3.8 1 1.4 1.8 1.6l3.4.9c1.4.4 2.2 1.5 2.2 2.9v1.6c0 .8-.6 1.5-1.5 1.5H3.5c-.8 0-1.5-.7-1.5-1.5v-1z" />
+                <path d="M2 15.5h20" />
+                <path d="M11.2 9.4l-1.5 1.6" />
+                <path d="M12.6 10.6l-1.6 1.7" />
+                <path d="M14 11.8l-1.5 1.5" />
+              </svg>
+              <span>Visiting scenic destinations and hidden gems.</span>
+            </li>
+            <li>
+              <svg class="mv-shoe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 15.5c0-1.6.9-2.8 2.4-3.3l2.4-.8c.8-.3 1.4-1 1.6-1.8l.4-1.6c.2-.7.8-1 1.4-.7l1.8.8c.5.2.9.7 1.1 1.2l.5 1.5c.3.8 1 1.4 1.8 1.6l3.4.9c1.4.4 2.2 1.5 2.2 2.9v1.6c0 .8-.6 1.5-1.5 1.5H3.5c-.8 0-1.5-.7-1.5-1.5v-1z" />
+                <path d="M2 15.5h20" />
+                <path d="M11.2 9.4l-1.5 1.6" />
+                <path d="M12.6 10.6l-1.6 1.7" />
+                <path d="M14 11.8l-1.5 1.5" />
+              </svg>
+              <span>Enjoying outdoor adventures and nature views.</span>
+            </li>
+          </ul>
+        </figure>
+
+        <figure class="hobby-photo-card">
+          <img src="images/hobby-2.jpg" alt="Hobby photo 2" class="hobby-img" />
+          <figcaption>Hobby 02 • Flower Making &amp Floral Creativity •</figcaption>
+          <ul class="mv-hobby-custom-list mv-flower-list">
+            <li>Exploring different types of flowers and floral designs.</li>
+            <li>Creating colourful handmade flower arrangements.</li>
+            <li>Appreciating the beauty of flowers and creativity.</li>
+          </ul>
+        </figure>
+      </div>
+
+      <div class="hobby-description-box">
+        <h3><em>About My Hobbies</em></h3>
+        <p>
+          In my free time, I enjoy exploring new places, appreciating beautiful flowers and 	listening to music. I love discovering scenic destinations, exploring different 	floral designs and enjoying songs that match my mood.
+        </p>
+        <p>
+          These hobbies allow me to relax, express my creativity and appreciate the little things that make life <strong>meaningful</strong>.
+        </p>
+      </div>
+
+     
+      <div class="mv-mp3-separate-box">
+        <p class="song-kicker">MP3 AUDIO TRACK</p>
+        <h3 class="mv-mp3-track-title"><em>Afgan - Cinta Tanpa Syarat</em></h3>
+        <audio controls preload="metadata" class="mv-local-audio-player">
+          <source src="audio/afgan-song.mp3" type="audio/mpeg" />
+   
+        </audio>
+      </div>
+
+      <div class="hobby-song-box">
+        <div class="song-header">
+          <span class="song-badge">&#9835;</span>
+          <div>
+            <p class="song-kicker">FAVORITE SOUNDTRACK WHILE RELAXING</p>
+            <h3 class="song-title"><em>MonaVerse Cozy Playlist Track</em></h3>
+          </div>
+        </div>
+        <iframe
+          data-testid="embed-iframe"
+          style="border-radius:12px"
+          src="https://open.spotify.com/embed/track/4LzCVeWfVy2nkdwBcHDwxt?utm_source=generator&si=30daf639fc334b6d"
+          width="100%"
+          height="152"
+          frameBorder="0"
+          allowfullscreen=""
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 <strong>MonaVerse</strong>. All rights reserved.</p>
+      <p class="small-note">IMD318 Personal Resume Website • Classic Floral Editorial Theme</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

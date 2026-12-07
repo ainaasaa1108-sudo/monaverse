@@ -1,0 +1,110 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Mona" />
+  <title>Contact | MonaVerse</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .logo-cards-grid,
+    .logo-item-card,
+    .logo-frame,
+    .logo-link-label,
+    .contact-logo-img,
+    .logo-fallback,
+    #mv-copy-email {
+      position: relative;
+      z-index: 2;
+      pointer-events: auto;
+    }
+  </style>
+</head>
+<body id="top">
+
+  <div id="mv-notice-banner" class="notice-banner" role="status">
+    <span>Welcome to <strong>MonaVerse</strong> — Scroll up or down to experience smooth editorial motion.</span>
+    <button type="button" id="mv-close-notice" class="notice-close" aria-label="Close notification">
+      &times;
+    </button>
+  </div>
+
+  <header id="mv-header" class="site-header">
+    <div class="container header-flex">
+      <a href="index.html" class="monogram-badge" aria-label="MonaVerse Home">MV</a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="aboutme.html">About Me</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Experience &amp; Skills</a></li>
+          <li><a href="friends.html">My Friends</a></li>
+          <li><a href="friends.html#gallery">Photo Gallery</a></li>
+          <li><a href="hobbies.html">My Hobbies</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="education.html" class="btn-pill">My Resume</a>
+    </div>
+  </header>
+
+  <div class="container main-content">
+    <section id="contact" class="card-section editorial-card full-focus-section reveal-on-scroll" data-motion="up">
+      <div class="centered-section-header">
+        <p class="section-tag">GET IN TOUCH</p>
+        <h2><em>Contact</em></h2>
+        <div class="ornament-divider" aria-hidden="true"><span>&#10022;</span></div>
+        <p class="section-intro-note">
+          Connect with me on TikTok, Instagram, or Email:
+        </p>
+      </div>
+
+      <div class="logo-cards-grid">
+        <div class="logo-item-card">
+          <a href="https://www.tiktok.com/@monana.aaaa" target="_blank" rel="noopener noreferrer" aria-label="TikTok @monana.aaaa" class="logo-frame">
+            <img src="images/logo-tiktok.png" alt="TikTok Logo" class="contact-logo-img"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <span class="logo-fallback" style="display:none;">TT</span>
+          </a>
+          <a href="https://www.tiktok.com/@monana.aaaa" target="_blank" rel="noopener noreferrer" class="logo-link-label">
+            TikTok (@monana.aaaa)
+          </a>
+        </div>
+
+        <div class="logo-item-card">
+          <a href="https://www.instagram.com/ainaasaaa/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @ainaasaaa" class="logo-frame">
+            <img src="images/logo-instagram.png" alt="Instagram Logo" class="contact-logo-img"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <span class="logo-fallback" style="display:none;">IG</span>
+          </a>
+          <a href="https://www.instagram.com/ainaasaaa/" target="_blank" rel="noopener noreferrer" class="logo-link-label">
+            Instagram (@ainaasaaa)
+          </a>
+        </div>
+
+        <div class="logo-item-card">
+          <a href="mailto:ainaasaa1108@gmail.com" class="logo-frame">
+            <img src="images/logo-email.png" alt="Email Logo" class="contact-logo-img"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <span class="logo-fallback" style="display:none;">@</span>
+          </a>
+          <a href="mailto:ainaasaa1108@gmail.com" class="logo-link-label">ainaasaa1108@gmail.com</a>
+          <button type="button" id="mv-copy-email" data-email="ainaasaa1108@gmail.com" class="btn-sm">
+            Copy Email
+          </button>
+          <span id="mv-copy-status" class="copy-status" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 <strong>MonaVerse</strong>. All rights reserved.</p>
+      <p class="small-note">IMD318 Personal Resume Website • Classic Floral Editorial Theme</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
